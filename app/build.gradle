@@ -44,6 +44,9 @@ android {
             // jniLibs.srcDirs = ['libs']
         }
     }
+        packagingOptions {
+        pickFirst '**/librga.so'
+    }
 }
 
 dependencies {
