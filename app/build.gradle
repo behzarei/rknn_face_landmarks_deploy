@@ -44,8 +44,9 @@ android {
             // jniLibs.srcDirs = ['libs']
         }
     }
-        packagingOptions {
+    packagingOptions {
         pickFirst '**/librga.so'
+        pickFirst '**/librknnrt.so'
     }
 }
 
